@@ -1,0 +1,783 @@
+/* GENERAL WEBSITE STYLING */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(181, 35, 218)&;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* WEBSITE HEADER */
+
+header {
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+header p {
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION MENU */
+
+nav {
+    background-color: #2d6a4f;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+/* MAIN CONTENT */
+
+section {
+    padding: 25px;
+    margin: 15px;
+}
+
+section h2 {
+    color: #1b4332;
+    margin-bottom: 10px;
+}
+
+section p {
+    font-size: 16px;
+}
+
+/* PRODUCT AND SERVICE LISTS */
+
+section ul {
+    list-style-type: square;
+    padding-left: 25px;
+}
+
+section li {
+    padding: 5px;
+}
+
+/* WEBSITE FOOTER */
+
+footer {
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+footer p {
+    margin: 5px;
+}
+
+/* WHATSAPP CONTACT LINK */
+
+#contact a {
+    color: #1b4332;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #d4a017;
+    text-decoration: underline;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 15px;
+        margin: 10px;
+    }
+
+}
+
+/* SHOP IMAGE STYLING */
+
+#home img {
+    width: 100%;
+    max-width: 700px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* SHOP IMAGE ON MOBILE PHONES */
+
+@media (max-width: 600px) {
+    #home img {
+        height: 280px;
+    }
+}
+
+/* SERVICES PAGE IMAGES */
+
+.service-image {
+    width: 100%;
+    max-width: 600px;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+/* HOMEPAGE BUTTONS */
+.home-buttons {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.home-buttons a {
+    display: inline-block;
+    background-color: #1b4332;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 8px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.home-buttons a:hover {
+    background-color: #d4a017;
+    color: #1b4332;
+}
+
+/* HOMEPAGE CONTACT AREA */
+#contact {
+    background-color: white;
+    border-radius: 10px;
+    max-width: 800px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+/* PRODUCTS GALLERY */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+}
+
+.product-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.12);
+    padding-bottom: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h3 {
+    color: #1b4332;
+    margin: 15px 10px 5px;
+}
+
+.product-card p {
+    padding: 0 12px;
+    margin: 5px;
+}
+
+@media (max-width: 700px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .product-card img {
+        height: 150px;
+    }
+}
+
+@media (max-width: 400px) {
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Services page design */
+
+.services-section {
+    padding: 35px 25px;
+}
+
+.services-intro {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.service-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.10);
+}
+
+.service-card h3 {
+    color: #1b4332;
+    margin-top: 5px;
+}
+
+.service-gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.service-gallery img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.battery-image {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+@media (max-width: 700px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .service-gallery img {
+        height: 180px;
+    }
+}
+
+
+/* HOMEPAGE FEATURED PRODUCTS */
+
+.featured-products {
+    padding: 50px 25px;
+    margin: 30px auto;
+    max-width: 1100px;
+    text-align: center;
+}
+
+.featured-products h2 {
+    color: #1b4332;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    max-width: 650px;
+    margin: 0 auto 30px;
+    color: #555;
+}
+
+.product-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.product-card h3 {
+    color: #1b4332;
+    margin-bottom: 5px;
+}
+
+.gallery-button {
+    display: inline-block;
+    background: #1b4332;
+    color: white;
+    padding: 13px 25px;
+    margin-top: 30px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.gallery-button:hover {
+    background: #d4a017;
+}
+
+@media (max-width: 700px) {
+    .product-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+    .product-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* PROFESSIONAL HOMEPAGE WELCOME AREA */
+
+#home {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 60px 25px;
+    text-align: center;
+}
+
+#home h2 {
+    color: #1b4332;
+    font-size: 38px;
+    margin-bottom: 18px;
+}
+
+#home p {
+    max-width: 750px;
+    margin: 12px auto;
+    font-size: 18px;
+    color: #555;
+}
+
+#home img {
+    width: 100%;
+    max-width: 850px;
+    height: 420px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+    margin: 30px auto;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+.home-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.home-buttons a {
+    display: inline-block;
+    background: #1b4332;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 7px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.home-buttons a:hover {
+    background: #d4a017;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+    #home {
+        padding: 40px 18px;
+    }
+
+    #home h2 {
+        font-size: 29px;
+    }
+
+    #home p {
+        font-size: 16px;
+    }
+
+    #home img {
+        height: 280px;
+    }
+}
+
+
+/* WHY CHOOSE BEDMWA */
+
+.why-bedmwa {
+    background: #eaf1eb;
+    padding: 55px 25px;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.why-bedmwa h2 {
+    color: #1b4332;
+    font-size: 30px;
+}
+
+.why-intro {
+    max-width: 650px;
+    margin: 10px auto 30px;
+    color: #555;
+}
+
+.reasons-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.reason-card {
+    background: white;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.reason-card h3 {
+    color: #1b4332;
+}
+
+.reason-card p {
+    color: #555;
+    line-height: 1.7;
+}
+
+@media (max-width: 700px) {
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* PROFESSIONAL CONTACT SECTION */
+
+#contact {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 40px 25px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+#contact h2 {
+    color: #1b4332;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+#contact p {
+    font-size: 17px;
+    margin: 15px 0;
+}
+
+#contact a {
+    display: inline-block;
+    color: #1b4332;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 8px;
+}
+
+#contact a:hover {
+    color: #d4a017;
+    text-decoration: underline;
+}
+
+.contact-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.contact-buttons a {
+    background: #1b4332;
+    color: white !important;
+    padding: 13px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.contact-buttons a:hover {
+    background: #d4a017;
+    color: #1b4332 !important;
+}
+
+@media (max-width: 600px) {
+    #contact {
+        margin: 25px 12px;
+        padding: 30px 15px;
+    }
+}
+
+
+/* UPGRADED HEADER AND NAVIGATION */
+
+header {
+    background: linear-gradient(135deg, #143d2d, #2d6a4f);
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 17px;
+    color: #f5e8c7;
+}
+
+nav {
+    background-color: #123528;
+    padding: 16px 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    margin: 0;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #d4a017;
+    color: #143d2d;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 32px;
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 9px 11px;
+        font-size: 14px;
+    }
+}
+
+
+/* PROFESSIONAL HOMEPAGE DESIGN */
+
+#home {
+    padding: 45px 5%;
+    margin: 0;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.hero-text {
+    padding: 20px;
+}
+
+.welcome-label {
+    color: #b18416;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero-text h2 {
+    color: #1b4332;
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 15px 0;
+}
+
+.hero-text p {
+    font-size: 18px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.home-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.home-buttons a,
+.all-products {
+    background: #1b4332;
+    color: white;
+    padding: 13px 20px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-buttons a:hover,
+.all-products:hover {
+    background: #d4a017;
+    color: #1b4332;
+}
+
+.home-intro {
+    max-width: 850px;
+    margin: 65px auto;
+    text-align: center;
+}
+
+.home-intro h2,
+.featured-products h2 {
+    color: #1b4332;
+    font-size: 30px;
+}
+
+.featured-products {
+    text-align: center;
+    padding: 35px 10px;
+    background: #fff;
+    border-radius: 15px;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 30px 0;
+}
+
+.featured-card {
+    background: #f8f5e9;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.featured-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.featured-card h3 {
+    color: #1b4332;
+}
+
+.all-products {
+    display: inline-block;
+    margin: 15px 0;
+}
+
+@media (max-width: 750px) {
+    .hero-content {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 30px;
+    }
+
+    .home-buttons {
+        justify-content: center;
+    }
+
+    .hero-image img {
+        height: 300px;
+    }
+
+    .featured-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .featured-card img {
+        height: 230px;
+    }
+}
+
+
+.map-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
